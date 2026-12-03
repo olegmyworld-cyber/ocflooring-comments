@@ -401,5 +401,11 @@
   "published_on": "2026-12-02",
   "inbound_links_added": true,
   "note": "published by scheduled run 2026-12-02; inbound links added"
+ },
+ {
+  "slug": "carpet-vs-hardwood-room-by-room",
+  "published_on": "2026-12-03",
+  "inbound_links_added": true,
+  "note": "published by scheduled run 2026-12-03; inbound links added"
  }
 ]
