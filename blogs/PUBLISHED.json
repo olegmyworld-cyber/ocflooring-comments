@@ -407,5 +407,11 @@
   "published_on": "2026-12-03",
   "inbound_links_added": true,
   "note": "published by scheduled run 2026-12-03; inbound links added"
+ },
+ {
+  "slug": "refinishing-during-seattle-rainy-season",
+  "published_on": "2026-12-04",
+  "inbound_links_added": true,
+  "note": "published by scheduled run 2026-12-04; inbound links added"
  }
 ]
